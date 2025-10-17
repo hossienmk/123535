@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Vazirmatn", sans-serif;
+}
+
+body {
+  background-color: #0a0f1c;
+  color: #e0e0e0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(10, 15, 28, 0.9);
+  box-shadow: 0 2px 10px rgba(0, 255, 255, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  color: #00eaff;
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: #e0e0e0;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #00eaff;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+#hero {
+  text-align: center;
+  padding: 120px 10%;
+  background: radial-gradient(circle at center, #0f233d, #0a0f1c);
+}
+
+#hero h2 {
+  font-size: 2.5rem;
+  color: #00eaff;
+  margin-bottom: 15px;
+}
+
+#hero p {
+  font-size: 1.2rem;
+  color: #cfd8dc;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background-color: #00eaff;
+  color: #0a0f1c;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  background-color: #0a0f1c;
+  color: #00eaff;
+  border: 1px solid #00eaff;
+}
+
+#about, #services, #portfolio, #contact ,#mony {
+  text-align: center;
+}
+
+h3 {
+  font-size: 2rem;
+  color: #00eaff;
+  margin-bottom: 20px;
+}
+
+.services-grid, .portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.mony2{
+ display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+
+  ;
+}
+.link{
+  text-decoration: none;
+  color: white;
+}
+.monyG{
+  background: #10192f;
+  padding: 25px;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.monyG:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+}
+.card {
+  background: #10192f;
+  padding: 25px;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #0a0f1c;
+  border-top: 1px solid #00eaff33;
+  color: #aaa;
+}
+
+.socials a {
+  color: #00eaff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 1.3rem;
+}
